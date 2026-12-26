@@ -1,0 +1,80 @@
+/* Colours are the game's own boards: Meadow, Lantern New Year and the night board. */
+@font-face { font-family: Fredoka; font-weight: 300 700; font-display: swap; src: url(/fredoka.woff2) format('woff2'); }
+@font-face { font-family: Fredoka; font-weight: 300 700; font-display: swap; src: url(/fredoka-tr.woff2) format('woff2'); unicode-range: U+011E-011F, U+0130, U+015E-015F, U+20BA; }
+:root { --ink: #1d4a40; --soft: #3c5c53; --link: #a3341b; --go: #d2452a; --go-deep: #982d17; --cream: #f8f4d8; --line: #dfe5d2; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 19px/1.55 Fredoka, ui-rounded, system-ui, sans-serif; color: var(--ink); background: var(--cream); }
+img, video { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(40px, 6.2vw, 68px); font-weight: 700; }
+h2 { font-size: clamp(31px, 4.2vw, 46px); font-weight: 700; }
+h3 { font-size: 23px; font-weight: 600; }
+p { margin: 0; text-wrap: pretty; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #f5a524; outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: 22px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 16px; top: 10px; z-index: 2; background: #fff; padding: 10px; }
+
+.top { background: #cdeccf; }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 26px; padding-block: 14px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 23px; font-weight: 700; color: inherit; text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 12px; }
+nav { display: flex; gap: 24px; }
+nav a { padding: 10px 0; color: var(--ink); font-weight: 500; text-decoration: none; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+.hero { background: linear-gradient(#cdeccf, var(--cream)); padding-block: 34px 64px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: 28px 56px; }
+.hero p { font-size: 21px; color: var(--soft); max-width: 34ch; margin-top: 20px; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 30px; }
+.btn { display: inline-block; padding: 14px 26px; border-radius: 18px; background: var(--go); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 4px 0 var(--go-deep); }
+.btn:active { translate: 0 3px; box-shadow: 0 1px 0 var(--go-deep); }
+.play { position: relative; height: min(600px, 78vh); min-height: 460px; border-radius: 28px; overflow: hidden; background: #cdeccf; border: 6px solid #fffdf6; box-shadow: 0 14px 34px #1d4a4026; }
+.play iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+.band { padding-block: 72px; }
+.lead { font-size: 21px; color: var(--soft); max-width: 58ch; margin-top: 16px; }
+.first { background: #ffd2bb; } .first .lead, .fest .lead { color: #6a3a2c; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 34px 60px; align-items: center; }
+.night { background: #24305c; color: #eef1ff; } .night .lead, .night p { color: #ccd4f3; } .night a:not(.btn) { color: #ffd98a; }
+
+.moves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 60px; margin: 40px 0 0; padding: 0; list-style: none; }
+.moves li { display: grid; grid-template-columns: 104px 1fr 92px; gap: 20px; align-items: center; padding-block: 18px; border-top: 2px solid var(--line); }
+.moves li > img { height: 104px; width: 104px; object-fit: contain; }
+.moves p { color: var(--soft); font-size: 18px; line-height: 1.4; margin-top: 4px; }
+.moves svg { width: 92px; height: 92px; }
+
+.modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 48px; margin: 36px 0 0; }
+.modes dt { font-size: 23px; font-weight: 600; } .modes dd { margin: 4px 0 0; color: #ccd4f3; }
+.film { justify-self: center; width: min(300px, 78vw); border-radius: 26px; border: 6px solid #fffdf6; background: #cdeccf; }
+
+.facts { margin: 28px 0 0; padding: 0; list-style: none; font-size: 21px; font-weight: 500; }
+.facts li { padding: 13px 0; border-top: 2px solid var(--line); } .facts span { display: block; font-size: 18px; font-weight: 400; color: var(--soft); }
+.shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x proximity; padding: 6px max(22px, (100vw - 1076px) / 2) 20px; margin: 36px 0 0; list-style: none; }
+.shots li { flex: 0 0 min(270px, 70vw); scroll-snap-align: center; } .shots img { border-radius: 22px; }
+.fest { background: #ffd2bb; }
+.hats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px 18px; margin: 34px 0 0; padding: 0; list-style: none; text-align: center; font-weight: 500; line-height: 1.25; }
+.hats img { height: 118px; width: 100%; object-fit: contain; margin-bottom: 12px; }
+
+.doc { max-width: 720px; padding-block: 40px 80px; }
+.doc h1 { font-size: 42px; margin-bottom: 14px; } .doc h2 { font-size: 23px; font-weight: 600; margin: 30px 0 4px; } .doc p { color: var(--soft); margin: 6px 0; }
+.doc section + section { border-top: 2px solid var(--line); margin-top: 54px; padding-top: 42px; }
+.doc a { overflow-wrap: anywhere; }
+
+footer { background: #1d4a40; color: #dcefe2; padding-block: 34px; font-size: 17px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; } footer a { color: #fff; padding-block: 6px; } footer p { margin-right: auto; padding-block: 6px; }
+
+@media (max-width: 860px) {
+  body { font-size: 18px; }
+  .hero { padding-block: 22px 48px; } .hero .wrap, .split, .moves { grid-template-columns: minmax(0, 1fr); }
+  .hero p, .lead { font-size: 19px; } .band { padding-block: 54px; }
+  .hats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .play { height: 480px; min-height: 0; }
+}
+@media (max-width: 480px) {
+  .brand { font-size: 20px; } nav { gap: 20px; }
+  .modes { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .moves li { grid-template-columns: 78px 1fr 72px; gap: 14px; } .moves li > img { width: 78px; height: 84px; } .moves svg { width: 72px; height: 72px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

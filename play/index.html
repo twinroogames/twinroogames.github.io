@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Try Twinroo</title>
+<style>@font-face{font-family:Fredoka;font-weight:300 700;font-display:swap;src:url(/fredoka.woff2)format("woff2")}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0;overflow:hidden}body{color:#1d4a40;background:linear-gradient(var(--sky-a,#cdeccf), var(--sky-b,#f8f4d8));-webkit-user-select:none;user-select:none;font:500 17px/1.35 Fredoka,ui-rounded,system-ui,sans-serif}canvas{touch-action:pan-y;cursor:pointer;outline:none;width:100%;height:100%;position:absolute;inset:0}canvas:focus-visible{box-shadow:inset 0 0 0 4px #f5a524}#say{text-align:center;text-wrap:balance;pointer-events:none;margin:0;font-size:20px;position:absolute;inset:18px 18px auto}#bar{justify-content:center;gap:10px;display:flex;position:absolute;inset:auto 16px 16px}button{font:inherit;color:inherit;cursor:pointer;background:#fffdf6;border:0;border-radius:16px;min-height:48px;padding:0 22px;box-shadow:0 3px #dfe5d2}button:active{translate:0 2px;box-shadow:0 1px #dfe5d2}button:focus-visible{outline-offset:2px;outline:3px solid #f5a524}button[hidden]{display:none}button:disabled{opacity:.5;cursor:default}#next{color:#fff;background:#d2452a;font-weight:600;box-shadow:0 3px #982d17}</style>
+  <script type="module" crossorigin src="/play/assets/index-5tBk8SfB.js"></script>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="Puzzle board. Use the arrow keys to move and Enter to choose."></canvas>
+<p id="say" aria-live="polite">Loading the board…</p>
+<div id="bar"><button id="undo" disabled>Undo</button><button id="next" hidden>Next board</button></div>
+</body>
+</html>
