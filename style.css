@@ -71,6 +71,7 @@ nav { align-items: center; }
 .langs { position: relative; } .langs summary, .faq summary { cursor: pointer; }
 .langs summary { padding: 9px 14px; border-radius: 14px; background: #fffdf6; font-weight: 500; }
 .langs:not([open]) ul { display: none; }
+.langs summary { display: flex; align-items: center; gap: 8px; list-style: none; } .langs summary::-webkit-details-marker { display: none; }
 .langs ul { position: absolute; right: 0; z-index: 3; margin: 8px 0 0; padding: 8px; list-style: none; width: 230px; max-width: calc(100vw - 44px); border-radius: 18px; background: #fffdf6; box-shadow: 0 14px 34px #1d4a4033; }
 .langs li a { display: block; padding: 9px 12px; }
 .hero .side { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); }
